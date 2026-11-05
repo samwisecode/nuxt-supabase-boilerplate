@@ -1,4 +1,4 @@
-# oma-app-1
+# nuxt-supabase-boilerplate
 
 Nuxt 4 boilerplate with [shadcn-vue](https://www.shadcn-vue.com), Tailwind CSS 4, and server-side [Supabase](https://supabase.com) email and password auth.
 
